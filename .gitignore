@@ -1,0 +1,27 @@
+# Terraform working directory
+**/.terraform/*
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Variable files
+*.tfvars
+*.tfvars.json
+
+# Terraform plans
+*.tfplan
+plan.out
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Keep Terraform lock files
+!**/.terraform.lock.hcl
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
